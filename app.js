@@ -9,7 +9,7 @@ const doctorsRoutes = require('./routes/doctors')
 const app = express()
 
 app.use((req, res, next) => {
-  setTimeout(() => next(), 500)
+  setTimeout(() => next(), 0)
 })
 app.use(cors())
 app.use(bodyParser.json())
